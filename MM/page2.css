@@ -1,0 +1,61 @@
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  line-height: 1.4;
+}
+
+main, header, footer { padding: 16px 12px; }
+
+h1 { margin: 16px 0; font-size: 26px; }
+p  { margin: 6px 0 10px; }
+
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 340px;   
+  height: auto;
+  margin: 10px auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+
+.stil,
+.nauchnuk,
+.clava,
+.monitor { max-width: 500px; }
+
+
+.karta { max-width: 700px; }
+
+
+.ilon,
+.human {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: none;         
+}
+
+.ilon2,
+.human2 {
+  font-size: 16px;
+  font-weight: normal;
+  margin: 10px auto 16px;
+  max-width: 900px;         
+}
+
+.vyluca {
+  font-size: 16px;
+  margin: 4px 0;
+  color: #ddd;
+}
+

@@ -1,0 +1,305 @@
+body {
+  font-family: sans-serif;
+}
+
+header {
+  background-color: black;
+}
+
+.logo {
+  height: 100px;
+  width: 180px;
+}
+
+
+
+.rav1 p {
+  width: 350px;
+  text-align: center;
+}
+
+.camry2 p {
+  width: 350px;
+  text-align: center;
+}
+
+header,
+h1 {
+  text-align: center;
+}
+
+.catalogs img {
+  width: 350px;
+  height: 250px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 50px black;
+}
+
+.catalog {
+  text-align: center;
+
+}
+
+.camry2 {
+  width: 250px;
+  text-align: center;
+}
+
+.camry2 h2 {
+  color: grey;
+  text-align: center;
+}
+
+.Prius3 h2 {
+  color: grey;
+  text-align: center;
+}
+
+
+.Prius3 {
+  width: 250px;
+  text-align: center;
+}
+
+.catalogs {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.vidgyky {
+  text-align: center;
+
+}
+
+.znayty {
+  text-align: center;
+
+}
+
+.map {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 20px;
+  gap: 30px;
+}
+
+/* Контейнер каталогу по центру + адаптивна сітка */
+.catalogs {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  justify-items: center;   /* картки по центру колонки */
+  align-items: start;
+}
+
+/* Єдине оформлення картки */
+.car-card {
+  width: 100%;
+  max-width: 360px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Зображення */
+.catalogs img {
+  width: 100%;
+  height: 50%;
+  aspect-ratio: 4 / 3;        /* рівномірні пропорції */
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  display: block;
+}
+
+/* Текст усередині картки */
+.car-title {
+  margin: 14px 0 8px;
+  color: #333;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.car-desc {
+  margin: 0;
+  color: #555;
+  line-height: 1.55;
+}
+
+/* Ціна притиснута донизу, все по центру */
+.car-price {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 20px;
+  font-weight: 800;
+  color: #111;
+}
+
+/* Опціональна легка сірість підпунктів, якщо хочеш */
+.camry2 h2,
+.Prius3 h2 { color: #4b5563; }
+
+/* Трохи щільніше на дуже вузьких екранах */
+@media (max-width: 480px) {
+  .catalogs { gap: 20px; }
+  .car-card { padding: 14px; }
+}
+
+
+.text {
+  flex: 1;
+}
+
+.reviews {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.reviews__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 28px;
+}
+
+.review__card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.review__avatar {
+  border-radius: 35%;
+  object-fit: cover;
+}
+
+.review__name {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+.review__text {
+  margin: 4px 0 0;
+  font-size: 1rem;
+}
+
+
+.text h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.opys {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.fmodel {
+  max-width: 600px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.fmodel,
+img {
+  width: 350px;
+  height: 250px;
+}
+
+
+.vidgykyfirst {
+  border-radius: 10px;
+
+}
+
+.vidgykysecond {
+  border-radius: 10px;
+
+}
+
+.adress {
+  text-align: center;
+
+}
+
+.adresstwo {
+  text-align: center;
+}
+
+.instagram {
+  height: 50px;
+  width: 50px;
+}
+
+iframe{
+  display: block;
+  margin: 0 auto;
+  width: 900px;
+}
+
+
+.imgcamry {
+  display: flex;
+  justify-content: center;
+}
+
+.bogdan {
+  text-align: center;
+}
+
+.bogdanvidgyk {
+  text-align: right;
+
+}
+
+.andryi {
+  text-align: center;
+}
+
+.andryividgyk {
+  text-align: right;
+}
+
+.rawf {
+  color: grey;
+  text-align: center;
+}
+
+.rav1 h2 {
+  text-align: center;
+}
+
+.rawf:hover {
+  color: black;
+  transition: 5s linear;
+}
+
+footer img {
+  display: block;
+  margin: 0 auto;
+  padding: 10px;
+}
+a{
+  text-decoration: none;
+}
+
